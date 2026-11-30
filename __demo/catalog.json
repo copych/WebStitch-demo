@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defaultId": "c9bb1f2bd55029a79ecc61e106ad02f297d93b545b3ce12a0753f8b5b144c3d4",
+  "patterns": [
+    {
+      "id": "1f9616da22b0653d8ca656629a7d70256b931b7adbf4db3e670446b91064f847",
+      "title": "2010",
+      "width": 60,
+      "height": 60,
+      "objects": 1300,
+      "colors": 9,
+      "researchPreview": false,
+      "available": true
+    },
+    {
+      "id": "97e9e9babb335d8d38866701f44d145043b7ab0b77464c609022799ac05bd4ff",
+      "title": "2066",
+      "width": 300,
+      "height": 140,
+      "objects": 26196,
+      "colors": 47,
+      "researchPreview": true,
+      "available": true
+    },
+    {
+      "id": "c9bb1f2bd55029a79ecc61e106ad02f297d93b545b3ce12a0753f8b5b144c3d4",
+      "title": "2236АС",
+      "width": 120,
+      "height": 120,
+      "objects": 5037,
+      "colors": 15,
+      "researchPreview": true,
+      "available": true
+    },
+    {
+      "id": "905d9b5856ecaf34f8b9c6858e79477a5741a547cf5bb178e256f1bd4c799564",
+      "title": "2242",
+      "width": 120,
+      "height": 140,
+      "objects": 9064,
+      "colors": 28,
+      "researchPreview": true,
+      "available": true
+    }
+  ]
+}
