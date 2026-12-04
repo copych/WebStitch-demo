@@ -3,6 +3,16 @@
   "defaultId": "c9bb1f2bd55029a79ecc61e106ad02f297d93b545b3ce12a0753f8b5b144c3d4",
   "patterns": [
     {
+      "id": "0543db1bd86cec9fac95ff911b629bc37ef2a2023b882137f384aa79e531a73c",
+      "title": "1250",
+      "width": 66,
+      "height": 83,
+      "objects": 1238,
+      "colors": 12,
+      "researchPreview": false,
+      "available": true
+    },
+    {
       "id": "1f9616da22b0653d8ca656629a7d70256b931b7adbf4db3e670446b91064f847",
       "title": "2010",
       "width": 60,
